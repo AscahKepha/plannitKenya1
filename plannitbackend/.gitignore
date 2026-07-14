@@ -1,0 +1,17 @@
+# Virtual environment — never commit this (each developer creates their own)
+.venv/
+
+# Environment secrets
+.env
+
+# SQLite database file (local dev data)
+*.db
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE folders
+.vscode/
+.idea/

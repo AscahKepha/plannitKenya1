@@ -1,0 +1,11 @@
+# Python backend files to ignore
+**/__pycache__/
+**/.venv/
+**/venv/
+**/*.pyc
+
+# Node/React frontend files to ignore
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local

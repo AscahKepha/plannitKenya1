@@ -1,0 +1,19 @@
+# Web framework — builds your API and handles HTTP requests
+fastapi==0.136.1
+
+# ASGI server — runs the FastAPI app (like "npm start" for Node)
+uvicorn[standard]==0.51.0
+
+# Database ORM — lets Python talk to the database using classes
+sqlalchemy==2.0.36
+
+# Data validation — checks that request/response data is correct
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# Load settings from a .env file
+python-dotenv==1.0.1
+
+# Generate QR codes for digital tickets
+qrcode==7.4.2
+pillow==12.3.0

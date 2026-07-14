@@ -1,0 +1,1 @@
+"""PlannitKenya backend application package."""
